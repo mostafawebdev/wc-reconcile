@@ -1,0 +1,14 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+$autoload = __DIR__ . '/../vendor/autoload.php';
+if (!is_file($autoload)) {
+    fwrite(STDERR, 'Run composer install first.' . PHP_EOL);
+    exit(2);
+}
+
+require $autoload;
+
+exit(WcReconcile\Cli::main($argv));
