@@ -1,0 +1,8 @@
+Transaction ID,Order Reference,Gross,Fee,Net,Currency,Type,Status
+txn_9001,1041,"1,240.00",36.00,"1,204.00",USD,payment,settled
+txn_9002,1042,318.50,9.55,308.95,USD,payment,settled
+txn_9003,1045,"1,750.25",51.00,"1,699.25",USD,payment,settled
+txn_9004,1046,420.00,12.60,407.40,EUR,payment,settled
+txn_9005,1048,"2,300.00",66.00,"2,234.00",USD,payment,settled
+txn_9006,1048,"2,300.00",66.00,"2,234.00",USD,payment,settled
+txn_9007,1099,75.00,2.25,72.75,USD,payment,settled

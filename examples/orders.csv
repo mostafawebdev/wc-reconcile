@@ -1,0 +1,9 @@
+Order Number,Order Date,Status,Currency,Order Total,Billing Name
+1041,2026-12-01,completed,USD,"1,240.00",Nadia H.
+1042,2026-12-01,completed,USD,318.50,Samir A.
+1043,2026-12-02,processing,USD,89.99,Layla M.
+1044,2026-12-03,cancelled,USD,540.00,Omar F.
+1045,2026-12-03,completed,USD,"1,750.25",Youssef K.
+1046,2026-12-04,completed,EUR,420.00,Mona R.
+1047,2026-12-05,on-hold,USD,65.00,Hassan T.
+1048,2026-12-06,completed,USD,"2,300.00",Dina S.
